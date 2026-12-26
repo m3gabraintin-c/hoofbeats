@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hoofbeats medical trivia</title>
+<meta name="claude:search" content="Hoofbeats is a medical trivia game. The player names one thing that fits a prompt, such as a carpal bone or a beta blocker, and rarer answers score more points, up to 100 a prompt and 700 a round. Players choose Medicine, Pharmacy or Combined. It has a daily round of seven timed prompts, past rounds, an unlimited mode that never runs out, a one-minute stampede for naming as many as possible, and a field guide of answers found. A short demo plays itself. Bright pink and yellow savannah look with striped zebra art.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Rammetto+One&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="home" class="brand">Hoofbeats</button>
+  <span class="row"><span id="streak"></span><button class="text" id="sound">Sound off</button></span>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer>Trivia for fun. The answer lists are selective and haven't been reviewed by a clinician, so don't use them for patient care.</footer>
+<div id="demo" hidden><span id="caption" role="status"></span><button class="go" id="stop-demo">Stop demo</button></div>
+<div id="say" role="status" aria-live="polite"></div>
+<script src="questions.js"></script>
+<script src="aliases.js"></script>
+<script src="engine.js"></script>
+<script src="sound.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
